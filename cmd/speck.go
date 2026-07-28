@@ -12,13 +12,14 @@ import (
 // speckCmd represents the speck command
 var speckCmd = &cobra.Command{
 	Use:   "speck",
-	Short: "A brief description of your command",
-	Long: `A longer description that spans multiple lines and likely contains examples
-and usage of using your command. For example:
+	Short: "Display detailed system information from the command line",
+	Long: `SystemInfo is a lightweight and fast command-line application
+written in Go for displaying detailed hardware and operating system
+information.
 
-Cobra is a CLI library for Go that empowers applications.
-This application is a tool to generate the needed files
-to quickly create a Cobra application.`,
+It provides quick access to CPU, memory, storage, operating system,
+network, and other system details directly from your terminal without
+requiring additional graphical software.`,
 	Run: func(cmd *cobra.Command, args []string) {
 		internal.Spek()
 	},
@@ -26,14 +27,4 @@ to quickly create a Cobra application.`,
 
 func init() {
 	rootCmd.AddCommand(speckCmd)
-
-	// Here you will define your flags and configuration settings.
-
-	// Cobra supports Persistent Flags which will work for this command
-	// and all subcommands, e.g.:
-	// speckCmd.PersistentFlags().String("foo", "", "A help for foo")
-
-	// Cobra supports local flags which will only run when this command
-	// is called directly, e.g.:
-	// speckCmd.Flags().BoolP("toggle", "t", false, "Help message for toggle")
 }
