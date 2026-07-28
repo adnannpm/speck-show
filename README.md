@@ -1,8 +1,8 @@
 ### SPECK-SHOW-TOOL
 
-Digunakan untuk menampilkan sebuah speck yang ada di system operasi kita.
+Used to display a speck present in our operating system.
 
-Disarankan untuk linux
+Recommended for Linux
 
-ketik untuk melihat speck
+Type the following to view the speck
 `go run ./main.go speck`
