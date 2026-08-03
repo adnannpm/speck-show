@@ -8,6 +8,7 @@ import (
 	"os"
 
 	"github.com/spf13/cobra"
+	"spek/internal/version"
 )
 
 
@@ -15,6 +16,7 @@ import (
 var rootCmd = &cobra.Command{
 	Use:   "spek",
 	Short: "A brief description of your application",
+	Version: version.VERSION,
 	Long: `A longer description that spans multiple lines and likely contains
 examples and usage of using your application. For example:
 

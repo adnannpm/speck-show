@@ -15,6 +15,7 @@ func Spek() {
 	myOs, _ := host.Info()
 	strg, _ := disk.Usage("/")
 
+	fmt.Println("-+---------------------------------------------+-")
 	if len(info) > 0 {
 		c := info[0]
 		fmt.Println(c.ModelName)
@@ -25,5 +26,6 @@ func Spek() {
 	fmt.Println("Kernel Version: ", myOs.KernelVersion)
 	fmt.Println("OS: ", myOs.OS)
 	fmt.Println("OS Version: ", myOs.PlatformVersion)
-	fmt.Printf("Storage: %2.f GB", float64(strg.Total)/1024/1024/1024)
+	fmt.Printf("Storage: %2.f GB \n", float64(strg.Total)/1024/1024/1024)
+	fmt.Println("-+---------------------------------------------+-")
 }
