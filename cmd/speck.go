@@ -1,13 +1,15 @@
 /*
 Copyright © 2026 NAME HERE <EMAIL ADDRESS>
-
 */
 package cmd
 
 import (
-	"spek/internal"
+
+
 	"github.com/spf13/cobra"
 )
+
+
 
 // speckCmd represents the speck command
 var speckCmd = &cobra.Command{
@@ -21,7 +23,7 @@ It provides quick access to CPU, memory, storage, operating system,
 network, and other system details directly from your terminal without
 requiring additional graphical software.`,
 	Run: func(cmd *cobra.Command, args []string) {
-		internal.Spek()
+		
 	},
 }
 
