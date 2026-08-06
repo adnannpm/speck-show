@@ -8,10 +8,12 @@ import (
 )
 
 func (s *Server) GetDataChecker(c *gin.Context) {
-	data, err := checker.Spek()
+	spec, err := checker.Spek()
 	if err != nil {
 		c.JSON(http.StatusInternalServerError, gin.H{"error": err.Error()})
 		return
 	}
+
+	data := []*checker.SpecData{spec}
 	c.JSON(http.StatusOK, data)
 }

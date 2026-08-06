@@ -1,0 +1,4 @@
+datasets:
+  - name: checker
+    endpoint: scan
+    key: [hostname]
