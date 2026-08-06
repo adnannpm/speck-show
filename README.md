@@ -9,7 +9,7 @@ Optimized primarily for **Linux**.
 
 ---
 
-## 🚀 Features
+## Features
 
 - **Instant Hardware Snapshots**: OS, kernel, uptime, CPU model, core breakdown, physical/logical usage, RAM, Swap, and disk space.
 - **Real-Time Sensor Temps**: Fetches CPU and hardware temperature sensors on supported platforms.
@@ -18,7 +18,7 @@ Optimized primarily for **Linux**.
 
 ---
 
-## 📦 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -54,7 +54,7 @@ cd speck-show
 
 ---
 
-## 🛠 Usage & Commands
+## Usage & Commands
 
 ### 1. View System Specs (`spek speck`)
 
@@ -147,7 +147,7 @@ By default, this sets up config files located at `/etc/ojtguardian/plugins/speck
 
 ---
 
-## ⚙️ Global Options
+## Global Options
 
 | Flag | Short | Description | Default |
 | --- | --- | --- | --- |
@@ -157,7 +157,7 @@ By default, this sets up config files located at `/etc/ojtguardian/plugins/speck
 
 ---
 
-## 📜 License
+## License
 
 Distributed under the [MIT License](LICENSE).
 
